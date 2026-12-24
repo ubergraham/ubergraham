@@ -2,7 +2,11 @@
 
 If I search a patient’s chart for “colonoscopy,” I’d really like to see the actual colonoscopy report before the 47 notes reminding the patient they’re due for one.
 
-So I [played around with ranking search results](https://github.com/ubergraham/clinically_informed_search_rag) based on *where in the chart* the words showed up. (Yes, there’s an LLM involved. I’m pretty sure we could’ve fixed that particular problem years ago.)
+So I [played around with ranking search results](https://github.com/ubergraham/clinically-informed-search) based on *where in the chart* the words showed up. (Yes, there’s an LLM involved. I’m pretty sure we could’ve fixed that particular problem years ago.)
+
+But say I’m trying to figure out *why the patient never got the colonoscopy*. Now I probably want the progress note I just buried.
+
+This is the part of building AI tools for medicine that I find fascinating. I can get an LLM to give me a really good summary of the three notes I handed it. How often was the answer in the fourth note? And would I have kept looking if I’d just read a really good summary?
 
 I’m Graham. I’m an ER doc and clinical informaticist who spent nearly two decades at Kaiser Permanente. I co-founded [MDCalc](https://www.mdcalc.com/) and [Offcall](https://www.offcall.com/). At MDCalc, I helped build [CrossCover](https://crosscover.ai/) to give physicians a second opinion on what their AI just told them. A lot of what I build starts with some variation of “Why the hell does it work this way?”
 
