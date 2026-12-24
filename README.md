@@ -4,7 +4,7 @@ If I search a patient’s chart for “colonoscopy,” I’d really like to see 
 
 So I [played around with ranking search results](https://github.com/ubergraham/clinically_informed_search_rag) based on *where in the chart* the words showed up. (Yes, there’s an LLM involved. I’m pretty sure we could’ve fixed that particular problem years ago.)
 
-I’m Graham. I’m an ER doc and clinical informaticist who spent nearly two decades at Kaiser Permanente. I co-founded [MDCalc](https://www.mdcalc.com/) and [Offcall](https://www.offcall.com/). A lot of what I build starts with some variation of “Why the hell does it work this way?”
+I’m Graham. I’m an ER doc and clinical informaticist who spent nearly two decades at Kaiser Permanente. I co-founded [MDCalc](https://www.mdcalc.com/) and [Offcall](https://www.offcall.com/). At MDCalc, I helped build [CrossCover](https://crosscover.ai/) to give physicians a second opinion on what their AI just told them. A lot of what I build starts with some variation of “Why the hell does it work this way?”
 
 ### A couple of other things I’ve built
 
